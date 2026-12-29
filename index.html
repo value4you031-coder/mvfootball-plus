@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MVFOOTBALL+</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#071326;color:white;font-family:Arial,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#0b1c35;border-bottom:2px solid #d5aa45}
+.logo{font-size:26px;font-weight:bold;color:#e5b94e}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{text-align:center;padding:65px 15px}
+.hero h1{font-size:42px;margin:0;color:#e5b94e}
+.hero p{color:#b9c5d6}
+.section{padding:25px 7%}
+.section h2{color:#e5b94e}
+.card{background:#102440;border:1px solid #263d5e;border-radius:12px;padding:22px;margin:12px 0}
+.match{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.score{font-size:22px;color:#e5b94e;font-weight:bold}
+.live{color:#ff5555;font-size:12px}
+footer{text-align:center;padding:25px;color:#8191a8}
+@media(max-width:600px){nav{display:none}.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">MVFOOTBALL+</div>
+<nav>
+<a href="#live">Live Scores</a>
+<a href="#leagues">Leagues</a>
+<a href="#news">News</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>THE WORLD OF FOOTBALL</h1>
+<p>Live Scores • Teams • Leagues • Transfers • News</p>
+</div>
+
+<section class="section" id="live">
+<h2>🔴 LIVE SCORES</h2>
+<div class="card">
+<div class="match">
+<strong>Manchester City</strong>
+<span class="score">2 - 1</span>
+<strong>Arsenal</strong>
+</div>
+<p class="live">● DEMO MATCH</p>
+</div>
+<div class="card">
+<div class="match">
+<strong>Real Madrid</strong>
+<span class="score">1 - 0</span>
+<strong>Barcelona</strong>
+</div>
+<p class="live">● DEMO MATCH</p>
+</div>
+</section>
+
+<section class="section" id="leagues">
+<h2>🏆 FOOTBALL LEAGUES</h2>
+<div class="card">Premier League</div>
+<div class="card">La Liga</div>
+<div class="card">Serie A</div>
+<div class="card">Bundesliga</div>
+<div class="card">Ligue 1</div>
+</section>
+
+<section class="section" id="news">
+<h2>📰 FOOTBALL NEWS</h2>
+<div class="card">Latest football news coming soon...</div>
+</section>
+
+<footer>© 2026 MVFOOTBALL+ | All Football. One Place.</footer>
+</body>
+</html>
